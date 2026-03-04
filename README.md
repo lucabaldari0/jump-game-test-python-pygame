@@ -2,7 +2,7 @@
 
 A simple 2D vertical jumping game developed in Python using Pygame.
 
-This project was created as a university-level exercise to practice
+This project was created as exercise to practice
 object-oriented programming, game loops, collision detection, and basic
 2D physics.
 
@@ -38,25 +38,6 @@ object-oriented programming, game loops, collision detection, and basic
 
 ------------------------------------------------------------------------
 
-## Installation
-
-1.  Install Python 3.11
-2.  Install dependencies:
-
-```{=html}
-<!-- -->
-```
-    pip install -r requirements.txt
-
-3.  Run the game:
-
-```{=html}
-<!-- -->
-```
-    python main.py
-
-------------------------------------------------------------------------
-
 ## Controls
 
 -   Left Arrow → Move left
@@ -74,7 +55,3 @@ This project helped me improve:
 -   Game loop management
 -   Collision handling
 -   Basic game mechanics implementation
-
-------------------------------------------------------------------------
-
-Developed for academic and learning purposes.
